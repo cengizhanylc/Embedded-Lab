@@ -1,17 +1,29 @@
 # Gömülü Sistemler Mühendislik Laboratuvarı 🚀
 
-Bu depo, bir mikrodenetleyiciyi sadece kodlayan değil; donanım, işlemci mimarisi, register seviyesi, haberleşme ve RTOS detaylarına kadar sisteme tam hakim bir mühendis olmak için yaptığım laboratuvar çalışmalarını içerir.
+Bu depo; mikrodenetleyici çevre birimlerini yalnızca hazır kütüphanelerle kullanmak yerine, elektronik temellerinden register seviyesine kadar anlayarak geliştirmek için hazırlanmış laboratuvar çalışmalarını içerir.
 
-## 🎯 Temel Felsefe
-Bu depo bir "Arduino kütüphanesi öğrenme" serüveni değildir. Abstraction (soyutlama) katmanlarının altında ne olduğunu anlamak için tasarlandı[cite: 1]. Her modülde şu 4 aşama uygulanır[cite: 1]:
-1. Kavramın teorisi[cite: 1]
-2. Küçük laboratuvar çalışması[cite: 1]
-3. Gerçek donanım üzerinde ölçüm (osiloskop, multimetre, logic analyzer)[cite: 1]
-4. Dokümantasyon ve teknik raporlama[cite: 1]
+## Temel çalışma yaklaşımı
 
-## 🗺️ Yol Haritası
-Bu depo aşağıdaki ana teknik omurgayı takip edecektir[cite: 1]:
-- **Aşama 1:** Elektronik + MCU Zihniyeti, C Dili, Register Seviyesi[cite: 1]
-- **Aşama 2:** Çevre Birimleri (GPIO, Timer, ADC, DMA) ve Haberleşme[cite: 1]
-- **Aşama 3:** Debugging, Driver Mimarisi ve RTOS Derinliği[cite: 1]
-- **Aşama 4:** Ürünleşme (Bootloader, Memory, Güç Yönetimi)[cite: 1]
+1. Kavramın fiziksel ve matematiksel temelini anlamak.
+2. Register seviyesinde laboratuvar çalışması yapmak.
+3. Gerçek donanım üzerinde ölçüm ve hata ayıklama gerçekleştirmek.
+4. Sonuçları teknik dokümantasyon ve test notlarıyla kayıt altına almak.
+
+## Yol haritası
+
+- **Aşama 1:** Elektronik, MCU mimarisi, C dili ve register seviyesi.
+- **Aşama 2:** GPIO, Timer, PWM, ADC, DMA ve haberleşme çevre birimleri.
+- **Aşama 3:** Debugging, sürücü mimarisi ve RTOS.
+- **Aşama 4:** Bootloader, bellek mimarisi, güvenilirlik ve ürünleşme.
+
+## Modül dizini
+
+| Modül | Başlık |
+|---|---|
+| [01](./01_Elektronik_ve_MCU_Zihniyeti/) | Elektronik ve MCU Zihniyeti |
+| [02](./02_C_Dili_Embedded_Odakli_Ustalik/) | C Dili – Embedded Odaklı Ustalık |
+| [03](./03_MCU_Mimarisi_Ve_Register_Seviyesi/) | MCU Mimarisi ve Register Seviyesi |
+| [04](./04_GPIO_TIMER_PWM_ISR/) | GPIO, Timer, PWM ve ISR |
+| [05](./05_ADC_DAC_DMA_Sensor_Zinciri/) | ADC, DAC, DMA ve Sensör Zinciri |
+
+Her modülün kendi README dosyası; hedeflerini, laboratuvarlarını, dosya yapısını ve tamamlanma kriterlerini açıklar.
